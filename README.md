@@ -13,7 +13,7 @@
 </p>
 
 <!-- Cabeçalho: apresentação e badges de contato -->
-<h1 align="center">Olá, eu sou a Andreza 👋</h1>
+<h1 align="center">Olá, eu sou a Andreza Silva👩🏻‍💻📊</h1>
 
 <p align="center">
   <b>Estudante de Ciência de Dados na FIAP</b><br>
