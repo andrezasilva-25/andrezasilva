@@ -9,7 +9,7 @@
      (o GitHub não aceita CSS, então o recorte precisa vir pronto na imagem).
      Se você trocar o nome de usuário, troque "Andreza224" no endereço abaixo pelo nome novo. -->
 <p align="center">
-  <img src="https://images.weserv.nl/?url=github.com/Andreza224.png&w=300&h=300&fit=cover&mask=circle&output=png" width="150" alt="Foto de Andreza do Livramento Silva">
+  <img src="https://images.weserv.nl/?url=github.com/andrezasilva-25.png&w=300&h=300&fit=cover&mask=circle&output=png" width="150" alt="Foto de Andreza do Livramento Silva">
 </p>
 
 <!-- Cabeçalho: apresentação e badges de contato -->
