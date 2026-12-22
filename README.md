@@ -1,5 +1,3 @@
-
-
 <!--
   README do perfil do GitHub — Andreza do Livramento Silva
   Para aparecer no topo do perfil, este arquivo fica num repositório público
@@ -7,10 +5,11 @@
   Comentários como este não aparecem na página.
 -->
 
-<!-- Foto: usa a mesma foto do seu perfil do GitHub.
+<!-- Foto redonda: o serviço images.weserv.nl pega a foto do seu perfil do GitHub e recorta em círculo
+     (o GitHub não aceita CSS, então o recorte precisa vir pronto na imagem).
      Se você trocar o nome de usuário, troque "Andreza224" no endereço abaixo pelo nome novo. -->
 <p align="center">
-  <img src="https://github.com/andrezasilva-25.png?size=300" width="150" alt="Foto de Andreza do Livramento Silva">
+  <img src="https://images.weserv.nl/?url=github.com/Andreza224.png&w=300&h=300&fit=cover&mask=circle&output=png" width="150" alt="Foto de Andreza do Livramento Silva">
 </p>
 
 <!-- Cabeçalho: apresentação e badges de contato -->
