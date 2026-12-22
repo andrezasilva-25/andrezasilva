@@ -1,10 +1,17 @@
 
+
 <!--
   README do perfil do GitHub — Andreza do Livramento Silva
   Para aparecer no topo do perfil, este arquivo fica num repositório público
   com o mesmo nome do usuário: Andreza224/Andreza224.
   Comentários como este não aparecem na página.
 -->
+
+<!-- Foto: usa a mesma foto do seu perfil do GitHub.
+     Se você trocar o nome de usuário, troque "Andreza224" no endereço abaixo pelo nome novo. -->
+<p align="center">
+  <img src="https://github.com/andrezasilva-25.png?size=300" width="150" alt="Foto de Andreza do Livramento Silva">
+</p>
 
 <!-- Cabeçalho: apresentação e badges de contato -->
 <h1 align="center">Olá, eu sou a Andreza 👋</h1>
@@ -34,5 +41,4 @@ Sou estudante de Tecnologia em Ciência de Dados na FIAP (conclusão prevista em
 - 📚 **Estudando agora:** arquitetura de dados, analytics e NoSQL
 - 🔎 **Buscando:** estágio ou primeira oportunidade como analista de dados júnior
 
----
 
